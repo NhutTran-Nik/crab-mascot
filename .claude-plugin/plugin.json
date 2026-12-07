@@ -1,0 +1,1 @@
+{ "name": "crab-mascot", "version": "0.2.0", "description": "A pixel Claude mascot standing on the prompt box: drag it, click it, and watch it type while Claude works.", "types": "./types/index.d.ts" }

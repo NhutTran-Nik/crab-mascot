@@ -1,0 +1,5 @@
+{
+  "name": "nik-mods",
+  "owner": { "name": "Nik" },
+  "plugins": [{ "name": "crab-mascot", "source": "./", "description": "A pixel Claude mascot standing on the prompt box." }]
+}
