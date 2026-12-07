@@ -1,4 +1,5 @@
 # crab-mascot
+<img width="596" height="74" alt="image" src="https://github.com/user-attachments/assets/9b416368-ded1-43d1-b97f-c4a04cfc2ef6" />
 
 A small pixel crab that stands on the top edge of the Claude Code Desktop prompt box.
 Drag it left or right, click it to see it work on its laptop, and watch it type while Claude is working.
