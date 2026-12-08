@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="122" viewBox="0 0 640 122" role="img" aria-label="Cập nhật lên bản mới">
+<rect width="640" height="122" rx="10" fill="#0c1a33"/>
+<path d="M0 10a10 10 0 0 1 10-10h620a10 10 0 0 1 10 10v22H0z" fill="#e9e9e9"/>
+<text x="14" y="21" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#222" >Windows PowerShell</text><text x="548" y="21" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#222" >—    ☐    ✕</text>
+<text x="16" y="58" font-family="Cascadia Mono,Consolas,Menlo,monospace" font-size="13" xml:space="preserve" fill="#cccccc">PS C:\Users\ban&gt; <tspan fill="#ffe66d" font-weight="bold">claude plugin marketplace update nik-mods</tspan></text>
+<text x="16" y="80" font-family="Cascadia Mono,Consolas,Menlo,monospace" font-size="13" xml:space="preserve" fill="#cccccc">PS C:\Users\ban&gt; <tspan fill="#ffe66d" font-weight="bold">claude plugin update crab-mascot@nik-mods</tspan></text>
+<text x="16" y="102" font-family="Cascadia Mono,Consolas,Menlo,monospace" font-size="13" xml:space="preserve" fill="#7ee787">✔ Plugin "crab-mascot" updated</text>
+</svg>

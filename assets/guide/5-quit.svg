@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-label="Chuột phải biểu tượng Claude ở khay hệ thống rồi chọn Quit">
+<rect width="640" height="190" rx="10" fill="#fafafa" stroke="#e5e5e5"/>
+<rect x="0" y="146" width="640" height="44" fill="#e9e9ee"/>
+<text x="430" y="174" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#222" >⌃</text>
+<rect x="462" y="156" width="24" height="24" rx="6" fill="#cd6e58"/><text x="469" y="173" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" >✳</text>
+<text x="560" y="166" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#222" >09:41</text><text x="540" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#222" >08/12/2026</text>
+<rect x="372" y="62" width="170" height="82" rx="8" fill="#fff" stroke="#ccc"/>
+<text x="390" y="88" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#222" >Open Claude</text><rect x="378" y="106" width="158" height="30" rx="5" fill="#fde7df"/><text x="390" y="126" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#111" font-weight="700">Quit</text>
+<text x="40" y="70" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#b4532f" font-weight="600">1. Chuột phải vào biểu tượng Claude</text><text x="40" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#b4532f" font-weight="600">    ở góc dưới bên phải màn hình</text><text x="40" y="126" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#b4532f" font-weight="600">2. Chọn Quit</text>
+<path d="M290 70C380 30 478 60 474 152M140 122H366" stroke="#b4532f" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+</svg>
