@@ -47,15 +47,16 @@ const laptop: Pixel[] = [
   [-4.2, 6.4, 3, 0.6, GREY],
 ]
 
-// Turned toward the laptop, sitting.
+// Turned toward the laptop, sitting: the body keeps its standing height and
+// sinks, the legs fold under it.
 const sitting: Pixel[] = [
-  [-1, 1, 6, 5],
-  [5, 1, 2, 5, SHADE],
+  [-1, 1, 6, 6],
+  [5, 1, 2, 6, SHADE],
   ...[-0.5, 1.3, 4, 5.8].flatMap((x, i): Pixel[] => {
     const fill = i === 3 ? SHADE : SKIN
     return [
-      [x, 6, 0.8, 1.5, fill],
-      [x + 0.4, 7.2, 1, 0.8, fill],
+      [x, 7, 0.8, 0.6, fill],
+      [x + 0.4, 7.4, 1, 0.6, fill],
     ]
   }),
   [-1, 2, 1, 1, INK],

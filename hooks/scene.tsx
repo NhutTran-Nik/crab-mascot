@@ -1,8 +1,9 @@
-// Draws and animates the crab on the drawing surface, and hears the pointer.
+// Draws and animates the crab and the developer on the drawing surface, and hears the pointer.
 import type { ClientModule } from 'claude-code'
 
 import { blink, lift, raise, SKIN, stand, typing, wink } from './art'
 import type { Pixel } from './art'
+import { IMPACT, lash } from './dev'
 import { CELL_H, CELL_W, COLUMNS, MIN_X, MIN_Y, ROWS, UNIT } from './size'
 
 type Props = { isWorking: boolean; offset: number; maxOffset: number }
@@ -11,6 +12,11 @@ type Props = { isWorking: boolean; offset: number; maxOffset: number }
 const TICK = 80
 const CLICK_TICKS = 40
 const DONE_TICKS = 14
+// While Claude works the developer cracks the whip once in every WHIP_EVERY ticks.
+const WHIP_EVERY = 28
+const WHIP_WAIT = 12
+// Art x from which a click is on the developer rather than the crab.
+const DEV_X = 11.5
 
 type Memory = {
   props: Props
@@ -22,12 +28,13 @@ type Memory = {
   workAt: number
   doneAt: number
   clickAt: number
+  whipAt: number
   drawn: Pixel[]
 }
 
 const typingAt = (t: number) => typing[Math.floor(t / 2) % typing.length]!
 
-const pose = (m: Memory): Pixel[] => {
+const crabPose = (m: Memory): Pixel[] => {
   const { t } = m
 
   if (m.isDragging) {
@@ -60,6 +67,20 @@ const pose = (m: Memory): Pixel[] => {
   return t % 56 < 2 ? blink : stand
 }
 
+// Ticks into the developer's current lash; outside one, no lash is drawn.
+const lashTime = (m: Memory) => {
+  if (m.isDragging) return -1
+  if (m.props.isWorking) return ((m.t - m.workAt) % WHIP_EVERY) - WHIP_WAIT
+  return m.t - m.whipAt
+}
+
+// The crab flinches as the whip lands; the developer is drawn over it.
+const pose = (m: Memory): Pixel[] => {
+  const at = lashTime(m)
+  const crab = crabPose(m)
+  return [...(at >= IMPACT && at < IMPACT + 3 ? raise(crab, 1) : crab), ...lash(at)]
+}
+
 const Crab: ClientModule<Props, { m: Memory; frame: number }> = (props, surface) => {
   const { Box } = surface.elements
   let held = surface.state
@@ -75,6 +96,7 @@ const Crab: ClientModule<Props, { m: Memory; frame: number }> = (props, surface)
       workAt: 0,
       doneAt: -1000,
       clickAt: -1000,
+      whipAt: -1000,
       drawn: stand,
     }
     let frame = 0
@@ -112,7 +134,11 @@ const Crab: ClientModule<Props, { m: Memory; frame: number }> = (props, surface)
           const offset = Math.min(m.props.maxOffset, Math.max(0, m.props.offset - delta))
           surface.post({ offset, isDropped: event.type === 'up' })
         } else if (event.type === 'up') {
-          m.clickAt = m.t
+          if ((at * CELL_W) / UNIT + MIN_X > DEV_X) {
+            m.whipAt = m.t
+          } else {
+            m.clickAt = m.t
+          }
         }
 
         if (event.type === 'up') {

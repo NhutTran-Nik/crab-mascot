@@ -34,7 +34,7 @@ export const register: Register = on => {
     return (
       <Box width={0}>
         <Box position="absolute" anchor="above" right={offset} width={COLUMNS} height={ROWS}>
-          <Client key="crab" module="./crab.tsx" props={{ isWorking, offset, maxOffset }} width={COLUMNS} height={ROWS} />
+          <Client key="scene" module="./scene.tsx" props={{ isWorking, offset, maxOffset }} width={COLUMNS} height={ROWS} />
         </Box>
       </Box>
     )
@@ -43,7 +43,7 @@ export const register: Register = on => {
   on('ui.message', async ($, e, next) => {
     const data = e.data as { offset?: unknown; isDropped?: unknown } | null
 
-    if (e.element !== 'crab' || typeof data?.offset !== 'number') {
+    if (e.element !== 'scene' || typeof data?.offset !== 'number') {
       return next(e)
     }
 

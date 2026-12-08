@@ -1,1 +1,1 @@
-{ "name": "crab-mascot", "version": "0.2.0", "description": "A pixel Claude mascot standing on the prompt box: drag it, click it, and watch it type while Claude works.", "types": "./types/index.d.ts" }
+{ "name": "crab-mascot", "version": "1.0.0", "description": "A pixel Claude mascot standing on the prompt box: drag it, click it, and watch it type while Claude works, with a developer cracking a whip behind it.", "types": "./types/index.d.ts" }
