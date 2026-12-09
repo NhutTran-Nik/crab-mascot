@@ -1,6 +1,6 @@
 # crab-mascot
 
-<img width="600" alt="A pixel crab typing on its laptop while a developer cracks a whip, on top of the prompt box" src="assets/demo.svg" />
+<img width="720" alt="Claude Code đang làm việc: cua gõ máy, Dev quất roi, đến khi xong việc" src="assets/demo.svg" />
 
 Một chú cua pixel và một anh Dev cầm roi, đứng trên khung chat của Claude Code. Claude làm việc thì cua gõ máy, Dev quất roi.
 
